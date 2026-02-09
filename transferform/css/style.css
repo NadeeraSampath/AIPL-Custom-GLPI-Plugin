@@ -1,0 +1,101 @@
+/* plugins/transferform/css/style.css */
+
+.transfer-container {
+    background: #e9ecef;
+    padding: 20px;
+    text-align: center;
+}
+
+.a4-page {
+    background: white;
+    width: 210mm;
+    min-height: 297mm;
+    padding: 15mm;
+    margin: 10px auto;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: left;
+    box-sizing: border-box;
+    display: block;
+}
+
+.hidden-form {
+    display: none;
+}
+
+.no-print {
+    margin-bottom: 20px;
+}
+
+.controls-bar button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 0 5px;
+    border: none;
+    background: #0056b3;
+    color: white;
+    border-radius: 4px;
+}
+
+.section-box {
+    border: 1px solid #000;
+    margin-bottom: 10px;
+    padding: 5px;
+}
+
+.user-info-table, .signature-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.user-info-table td {
+    padding: 5px;
+}
+
+.signature-table th, .signature-table td {
+    border: 1px solid #000;
+    padding: 5px;
+    width: 33%;
+    vertical-align: top;
+}
+
+.no-border-input {
+    border: none;
+    border-bottom: 1px dotted #ccc;
+    width: 100%;
+    background: #fff;
+}
+
+.clickable-title {
+    cursor: pointer;
+    text-decoration: underline;
+    color: #0056b3;
+}
+
+.clickable-icon {
+    cursor: pointer;
+    color: green;
+}
+
+.asset-row {
+    border: 1px dashed orange;
+    padding: 5px;
+    margin-bottom: 5px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.location-box {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 10px;
+    background: #f9f9f9;
+}
+
+@media print {
+    .no-print { display: none; }
+    body { background: white; }
+    .transfer-container { padding: 0; }
+    .a4-page { margin: 0; page-break-after: always; box-shadow: none; }
+}
